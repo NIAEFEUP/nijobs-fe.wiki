@@ -22,7 +22,7 @@ This wiki will dive into how the application is built and how you should incorpo
 ## Feature incorporation workflow
 An important aspect of keeping a project clean and newcomers friendly is to have a standard way of making changes and contribute. Thus, like other projects at NIAEFEUP, we like to follow the [Feature Branch Workflow](https://www.atlassian.com/git/tutorials/comparing-workflows/feature-branch-workflow). For all you know, there's only the `develop` branch, and whichever branch you create for what you are working on. To start developing, you should create a branch from the tip of `develop`. Normally, we name them according to the following rule: 
 
-`<feature|fix>/<small_title>-<related_issue_number>`
+`<feature|fix>/<small-title>-<related-issue-number>`
 
 An example is `feature/homepage-10` that was created to solve issue [#10](https://github.com/NIAEFEUP/nijobs-fe/issues/10)
 
