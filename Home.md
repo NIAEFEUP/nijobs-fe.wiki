@@ -26,7 +26,7 @@ An important aspect of keeping a project clean and newcomers friendly is to have
 
 An example is `feature/homepage-10` that was created to solve issue [#10](https://github.com/NIAEFEUP/nijobs-fe/issues/10)
 
-Once you are done, you should create a Pull Request from your branch to `develop` and explain what you problems you solved and the overall ideas of how you did it in the description. Ask for a reviewer (or more, if possible), normally some with more experience are recommended so that a better and more in-depth review is provided.
+Once you are done, you should create a Pull Request from your branch to `develop` and explain what problems you solved and the overall ideas of how you did it in the description. Ask for a reviewer (or more, if possible), normally some with more experience are recommended so that a better and more in-depth review is provided.
 
 > Tip: We like to keep our git history as clean as possible. To do that, you should squash your commits in a way that only the most relevant are there
 > - don't: 
